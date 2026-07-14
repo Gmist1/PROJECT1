@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budaka District Attendance Management System</title>
+    <link rel="shortcut icon" href="image/flag.png" type="image/x-icon">
+
+    <style>
+        * {
+    background-color: white;
+}
+
+.attend{
+    max-height: 100vh;
+    margin:0% 25rem;
+    border: solid black 0px;
+    padding: 1.5% 0%;
+    text-align: center;
+}
+h2{
+    text-align: center;
+}
+.image{
+    display: flex;
+    max-width: 100%;
+    margin: 0px;
+    padding: 0;
+    justify-content: space-around;
+    background-color: rgb(253, 62, 62);
+    padding-bottom: 2rem;
+
+}
+.firstimage{
+    width: 30px;
+    height: 20px;
+    padding-left: 0px;
+}
+    .firstimage{
+        border: solid red 2px ;
+        border-radius: 50%;
+    
+    }
+    button:hover{
+    color: blue;
+    background-color: cyan;
+    text-overflow: ellipsis;
+}
+img:hover{
+    filter: sepia(80%) hue-rotate(180deg);
+}
+img{
+    transition: 0.5s;
+}
+a{
+    text-decoration: none;
+    color:blue;
+    
+}
+form{
+    background-color: yellow;
+}
+a:hover{
+    color:rgb(9, 109, 9);
+}
+.link{
+    padding: 0.22em;
+}
+footer{
+    background-color: yellow;
+    text-align:center ;
+    padding: 0.2rem 0rem 0rem ;
+    margin: 5rem 6rem 0rem 6rem;
+   
+}
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 18px;
+    }
+
+    header h2 {
+        font-size: 14px;
+    }
+
+    button {
+        width: 50%;
+        margin-top: 3px;
+    }
+
+    
+}
+        
+    </style>
+    
+   
+</head>
+<body>
+    <div class="image" id="image">
+      <div class="fisrtimage"> <img src="image/flag.png" alt="gggg" width="90px" height="100px">
+      </div>
+       <div> <h1>BUDAKA DISTRICT ATTENDANCE </h1>
+    <h2> MANAGEMENT SYSTEM</h2></div>
+      <div class="secondimage"> <img src="image/flag.png" alt="secondimage" width="90px" height="100px"></div>
+    </div>
+    <div class="attend">
+             <div>
+            <h2 id="hi"> EMPLOYEE'S REGISTER </h2>
+            
+
+        </div>
+            <form autocomplete="off" action="logins.php" method="POST">
+               <fieldset>
+                <legend>
+                    <h2>ATTENDANCE PORTAL</h2>
+                </legend>
+                  <label for="time">ARRIVAL<span style="color: red;">*</span> </label>
+                <input type="radio" name="duration" id=""> 
+                <label for="time">DEPARTURE<span style="color: red;">*</span> </label> 
+                <input type="radio" name="duration" id=""><BR></BR>
+                <label for="time"> ARRIVE TIME<span style="color: red;">*</span></label>
+                <input type="datetime-local" name="" id=""> <BR><br>
+                <button type="submit">SUBMIT</button>
+                
+                <button type="reset">CLEAR</button>
+               </fieldset>
+
+
+            </form>
+        </div>
+        <div> 
+            <footer>
+        
+            <small> @ COPYRIGHT 2026, BUDAKA DISTRICT reserved</small>
+    </footer>
+        </div>
+        <script>
+            function togglepassword(){
+    const password = document.getElementById("password");
+    const button = document.querySelector("button");
+    if (password.type ==="password"){
+        password.type ="text";
+        button.textContent = "Hide";
+    
+    }else {
+        password.type = "password";
+        button.textContent = "show";
+    }
+}
+        </script>
+    
+</body>
+</html>

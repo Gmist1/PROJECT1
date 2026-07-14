@@ -1,0 +1,21 @@
+* {
+    background-color: rgb(200, 243, 243);
+}
+.attend{
+    max-height: 100vh;
+    margin:0% 25rem;
+    border: solid black 0px;
+    padding: 0% 10% ;
+    text-align: center;
+}
+h1{
+    text-align: center;
+    margin:  1% 45% 0% 45%;
+}
+
+footer{
+    background-color: darkcyan;
+    text-align:center ;
+    padding: 0.2rem 0rem;
+    margin: 0.3rem 30rem;
+}

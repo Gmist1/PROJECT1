@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budaka District Attendance Management System</title>
+    <link rel="shortcut icon" href="image/flag.png" type="image/x-icon">
+    <style>
+        * {
+    background-color: white;
+   
+}
+
+.attend{
+    max-height: 100vh;
+    margin:0% 25rem;
+    border: solid black 0px;
+    padding: 1.5% 0%;
+    text-align: center;
+}
+h2,h1{
+    margin-top: 0rem;
+    margin-bottom: 0rem;
+    text-align: center;
+}
+.image{
+    display: flex;
+    max-width: 100%;
+    margin: 0px;
+    padding: 0;
+    justify-content: space-around;
+    background-color: rgb(253, 62, 62);
+    padding-bottom: 2rem;
+
+}
+.firstimage{
+    width: 30px;
+    height: 20px;
+    padding-left: 0px;
+}
+    .firstimage{
+        border: solid red 2px ;
+        border-radius: 50%;
+    
+    }
+    button{
+        background-color: rgb(77, 19, 19);
+        color: white;
+    }
+    button:hover{
+    color: black;
+    background-color: yellow;
+    text-overflow: ellipsis;
+}
+img:hover{
+    filter: sepia(80%) hue-rotate(180deg);
+}
+img{
+    transition: 0.9s;
+}
+a{
+    text-decoration: none;
+    color:blue;
+    
+}
+a:hover{
+    color:yellow;
+    color: rgb(255, 65, 0);
+}
+.forgotpassword:hover{
+    color: red;
+}
+.link{
+    padding: 0.22em;
+}
+footer{
+    background-color:yellow;
+    text-align:center ;
+    padding: 0.2rem 0rem 0rem ;
+    margin: 5rem 6rem 0rem 6rem;
+   
+}
+form{
+background-color: yellow;
+}
+@media (max-width: 768px){
+
+}
+@media (max-width: 580px) {
+    body{
+        font-size: 12px;
+        
+        background-color: red;
+        margin: 0;
+        padding: 0;
+        display: flex;
+    }
+    form{
+        font-size: small;
+        padding: 0.5;
+        margin: 0.1;
+    }
+
+
+    header h1 {
+        font-size: 10px;
+    }
+
+    header h2 {
+        font-size: 7px;
+    }
+
+    button {
+        width: 25%;
+        margin-top: 1.5px;
+    }
+    img{
+        width: 20px;
+
+    }
+
+    
+}
+        
+    </style>
+    
+   
+</head>
+<body>
+    <div class="image" id="image">
+      <div class="fisrtimage"> <img src="image/flag.png" alt="gggg" width="90px" height="100px">
+      </div>
+       <div> <h1>BUDAKA DISTRICT ATTENDANCE </h1>
+    <h2> MANAGEMENT SYSTEM</h2></div>
+      <div class="secondimage"> <img src="image\flag.png" alt="secondimage" width="90px" height="100px"></div>
+    </div>
+    <div class="attend">
+             <div>
+            <h2 id="hi"> EMPLOYEE'S LOGIN </h2>
+            
+
+        </div>
+            <form autocomplete="off" action="logins.php" method="POST" id="form1">
+               <fieldset>
+                <legend>
+                    <h2>ATTENDANCE PORTAL</h2>
+                </legend>
+                 <label for="personalnumber"> PERSONAL NUMBER <span style="color: red;">*</span>: </label> <br>  
+                <input type="text" name="personalnumber" id="" placeholder=" please enter your persanal number" required maxlength="30" minlength="12"><BR></BR>
+                
+                <label for="password">PASSWORD <span style="color: red;">*</span>: </label><BR>
+                <input type="password" name="password" id="password" placeholder="**********"  minlength="8">  
+                
+                <button type="button" onclick="togglepassword()"> show </button><BR>
+                <small id="passworderror" style="color: red;"></small> <br>
+                <button type="submit">SUBMIT</button>
+                
+                <button type="reset">CLEAR</button>
+                <a href="#" target="_blank" rel="noopener noreferrer" id="forgotpassword" class="forgotpassword">forgot password ?</a>
+               </fieldset>
+     <span>I have already registered  </span><a href="reg.html" target="_blank" rel="noopener noreferrer">REGISTER</a>
+
+
+            </form>
+        </div>
+        <div> 
+            <footer>
+        
+            <small> <span style="color: red;">@ COPYRIGHT 2026 </span>,<b> BUDAKA DISTRICT</b> <span style="color: red;"></span>reserved</small>
+    </footer>
+        </div>
+        <script>
+            function togglepassword(){
+    const password = document.getElementById("password");
+    const button = document.querySelector("button");
+    if (password.type ==="password"){
+        password.type ="text";
+        button.textContent = "Hide";
+    
+    }else {
+        password.type = "password";
+        button.textContent = "show";
+    }
+}
+const form = document.getElementById("form1");
+form.addEventListener("submit", function (event){
+    event.preventDefault();
+    const password = document.getElementById("password").value.trim();
+    const error = document.getElementById("passworderror");
+    // clear the previous error
+    error.textContent ="";
+
+if (password.trim() ===""){
+    error.textContent = "password is required.";
+    return;
+    
+}
+else if (password.length < 8) {
+    alert("must be ");
+
+}
+else if(!/[A-Z]/.test(password)){
+    error.textContent = "password must contain atleast one upper case letter.";
+    return;
+    
+
+}else if(!/[a-z]/.test(password)){
+    error.textContent = "password must contain atleast one lower case letter.";
+    return;
+}else if(!/[0-9]/.test(password)){
+    error.textContent = "password must contain atleast one number.";
+    return;
+
+}else if(!/[!@#%&^$*(),.?{}|<>]/.test(password)){
+    error.textContent = "password must contain atleast one special characters.";
+    return;
+}else{
+   // error.textContent = "succeccfully entered";
+    return;
+}
+
+});
+
+        </script>
+    
+</body>
+</html>

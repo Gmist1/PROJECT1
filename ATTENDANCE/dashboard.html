@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Budaka District Attendance Management System</title>
+    <link rel="shortcut icon" href="image/flag.png" type="image/x-icon">
+
+</head>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    
+
+    
+
+
+}
+
+/* ================= BODY ================= */
+body {
+    background: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+     background-color:rgb(243, 243, 34);
+     margin: auto 0rem;
+}
+
+/* ================= HEADER ================= */
+header {
+    background: #0b3d91;
+    color: black;
+    text-align: center;
+    padding: 20px;
+    background-color: rgb(253, 62, 62);
+    margin: 0.5rem;
+   
+}
+
+header h1 {
+    font-size: 22px;
+}
+
+header h2 {
+    font-size: 16px;
+    font-weight: normal;
+}
+
+/* ================= NAVIGATION ================= */
+nav {
+    background: #062a66;
+    padding: 0px;
+    text-align: center;
+     background-color: rgb(73, 71, 71);
+     color: white;
+     border: 1px solid black;
+     margin: 0.5rem;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    padding: 8px 1px;
+    display: inline-block;
+    border-radius: 5px;
+    transition: 0.3s;
+    
+    
+}
+
+nav a:hover {
+    background: yellow;
+    color: black;
+   
+}
+
+/* ================= SECTIONS ================= */
+section {
+    background: white;
+    margin: 20px auto;
+    padding: 20px;
+    width: 90%;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* ================= DASHBOARD CARDS ================= */
+#dashboard p {
+    display: inline-block;
+    background: #e3eaf7;
+    padding: 15px;
+    margin: 10px;
+    border-radius: 8px;
+    width: 180px;
+    text-align: center;
+    font-weight: bold;
+    
+}
+
+/* ================= FORMS ================= */
+form {
+    margin-top: 10px;
+    padding: 0.5rem 5rem;
+    background-color:white;
+}
+#record{
+  
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid rgb(200, 243, 243);
+    border-radius: 5px;
+}
+
+button {
+    background: #0b3d91;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    background-color: red;
+}
+
+button:hover {
+    background: #062a66;
+    background-color: yellow;
+    color: black;
+}
+
+/* ================= TABLE ================= */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+table th {
+    background: #0b3d91;
+    color:rgb(200, 243, 243) ;
+    padding: 10px;
+    background-color: black;
+}
+
+table td {
+    text-align: center;
+    padding: 10px;
+    border-bottom: 1px solid rgb(200, 243, 243);
+}
+
+table tr:hover {
+    background: rgb(200, 243, 243);
+}
+
+/* ================= FOOTER ================= */
+footer {
+    text-align: center;
+    background: #062a66;
+    color:black;
+    padding: 15px;
+    margin-top: 20px;
+    background-color: yellow;
+
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* Tablets */
+@media (max-width: 768px) {
+
+    nav a {
+        display: block;
+        margin: 5px 0;
+    }
+
+    #dashboard p {
+        width: 90%;
+    }
+
+    section {
+        width: 95%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
+
+/* Mobile phones */
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 18px;
+    }
+
+    header h2 {
+        font-size: 14px;
+    }
+
+    button {
+        width: 50%;
+        margin-top: 3px;
+    }
+
+    table {
+        cellpadding:2px;
+        font-size: 8px;
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+.notification{
+    display: flex;
+    
+    width: 100%;
+}
+.notification1{
+    width: 100%;
+}
+.notification2{
+    width: 100%;
+}
+#delete{
+    
+    
+}
+</style>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <h1>BUDAKA DISTRICT LOCAL GOVERNMENT</h1>
+    <h2>Employee Attendance Management System</h2>
+</header>
+
+<!-- ================= NAVIGATION ================= -->
+
+<nav>
+      <div id="nav">
+        <div>
+          <img class="log" src="image/flag.png" alt="log" width="20px" />
+          <span> &triplus; BDLG</span>
+        </div>
+        <div id="links">
+          <a href="#home" target="_blank" class="link" id="ahome">Home </a>
+          <a href="reg.html" target="_blank" class="link" id="about">Register</a>
+          <a href="atend.html" target="_blank" class="link" id="work">Attendance</a>
+          <a href="#stats" target="_blank" class="link" id="contact" >Statistics </a
+          > <a href="#report" target="_blank">Report </a> 
+    <a href="login.html" target="_blank"> Login</a> 
+    
+    <a href="#reports" target="_blank">Reports</a>
+    <a href="#logout" target="_blank">Logout</a> 
+
+        </div>
+        
+      
+    </nav>
+
+
+<!-- ================= 1. DASHBOARD ================= -->
+<section id="dashboard">
+
+    <h2>Dashboard</h2>
+
+    <p>Total Employees: 120</p>
+    <p>Present Today: 95</p>
+    <p>Absent Today: 15</p>
+    <p>Late Today: 10</p>
+    <p>On Leave: 5</p>
+
+</section>
+
+<!-- ================= 2. RECORD ATTENDANCE ================= -->
+<section id="record">
+
+    <h2>Record Attendance</h2>
+
+    <form autocomplete="off" action="save_attendance.php" method="POST">
+       
+           
+             <label>Employee ID <b>: </b></label><br>
+        <input type="text" name="employee_id" required><br>
+
+        <label>Employee Name <b>: </b></label><br>
+        <input type="text" name="employee_name" required><br>
+
+        <label>Department <b>: </b></label><br>
+        <select name="department">
+            <option>Administration</option>
+            <option>Finance</option>
+            <option>Health</option>
+            <option>Education</option>
+            <option>Engineering</option>
+        </select><br>
+
+        <label>Status <b>: </b></label><br>
+        <select name="status">
+            <option>Present</option>
+            <option>Late</option>
+            <option>Absent</option>
+            <option>On Leave</option>
+        </select><br>
+
+        <label>Remarks <b>: </b></label><br>
+        <textarea name="remarks"></textarea>
+
+        <button type="submit">Save Attendance</button>
+
+      
+
+       
+
+    </form>
+
+</section>
+
+<!-- ================= 3. VIEW ATTENDANCE ================= -->
+<section id="view">
+
+    <h2>View Attendance Records</h2>
+
+    <table border="1">
+
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Status</th>
+            <th>Remarks</th>
+            <th>Actions</th>
+        </tr>
+
+        <tr>
+            <td>EMP001</td>
+            <td>John Okello</td>
+            <td>Finance</td>
+            <td>2026-07-02</td>
+            <td>08:10 AM</td>
+            <td>Present</td>
+            <td>-</td>
+            <td>
+                <button>Edit</button>
+                <button>Delete</button>
+            </td>
+        </tr>
+
+    </table>
+
+</section>
+
+
+
+
+</section>
+<div class="notification">
+
+    
+<div class="notification1"><!-- ================= 8. STATISTICS ================= -->
+<section id="stats">
+
+    <h2>Attendance Statistics</h2>
+
+    <ul>
+        <li>Attendance Rate: 85%</li>
+        <li>Most Present Employee: John Okello</li>
+        <li>Most Absent Employee: Jane Auma</li>
+        <li>Department Performance: Finance 90%</li>
+    </ul>
+
+</section></div>
+<div class="notification2"><!-- ================= 9. NOTIFICATIONS ================= -->
+<section id="notifications">
+
+    <h2>Notifications</h2>
+
+    <ul>
+        <li>Attendance recorded successfully</li>
+        <li>Attendance updated successfully</li>
+        <li>Duplicate attendance prevented</li>
+        <li>Error: Invalid Employee ID</li>
+    </ul>
+
+</section></div>
+
+</div>
+
+
+</div>
+<!-- ================= 7. UPDATE AND DELETE ================= -->
+<div class="notification">
+<div class="notification1"><!-- ================= 5. UPDATE ATTENDANCE ================= -->
+<section id="update">
+
+    <h2>Update Attendance</h2>
+
+    <form action="#" method="POST">
+
+        <label>Attendance ID</label><br>
+        <input type="text"><br><br>
+
+        <label>Status</label><br>
+        <select>
+            <option>Present</option>
+            <option>Late</option>
+            <option>Absent</option>
+            <option>On Leave</option>
+        </select><br><br>
+
+        <label>Remarks</label><br>
+        <textarea></textarea><br><br>
+     
+
+        <button type="submit">Update</button>
+
+    </form></div>
+<div class="notification2">
+
+<!-- ================= 6. DELETE ATTENDANCE ================= -->
+<section id="delete">
+
+    <h2>Delete Attendance</h2>
+
+    <p>Enter Attendance ID to delete record</p>
+
+    <input type="text" placeholder="Attendance ID">
+    <button>Delete</button>
+
+</section>
+<div class="notification2" ><!-- ================= 4. SEARCH ================= -->
+<section id="search">
+
+    <h2>Search Attendance</h2>
+
+    <input type="text" placeholder="Employee Name or ID">
+    <input type="date">
+
+    <button>Search</button>
+
+</section>
+</div>
+</div>
+
+
+</div>
+
+
+<!-- ================= 7. REPORTS ================= -->
+<section id="reports">
+
+    <h2>Attendance Reports</h2>
+
+    <button>Daily Report</button>
+    <button>Weekly Report</button>
+    <button>Monthly Report</button>
+    <button>Print Report</button>
+
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+
+    <p>
+        © 2026 Budaka District Local Government - Attendance Management System
+    </p>
+
+</footer>
+
+</body>
+</html>

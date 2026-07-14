@@ -1,0 +1,52 @@
+<?php
+//database connection in oeder of localhost, username, password, database name
+$conn = mysqli_connect("localhost", "root", "", "budakadistrict");
+//checks if failed to connect to the database and if it does, it will display an error message and stop the script
+if (!$conn) {
+    die("Connection failed: " . mysqli_connect_error());
+}
+//checks how the page is accessed, if it's not through a POST request, it redirects the user back to the login page
+if ($_SERVER["REQUEST_METHOD"] !== "POST") {
+    header("Location: admin_login.html");
+    exit;
+}
+session_start();
+include "db.php";
+
+$error = "";
+
+if ($_SERVER["REQUEST_METHOD"] === "POST") {
+    $username = trim($_POST['username']);
+    $password = trim($_POST['password']);
+
+    if ($username === "" || $password === "") {
+        $error = "Please enter both username and password.";
+    } else {
+        // Look up the user in the registration table
+        $stmt = $conn->prepare("SELECT password FROM registration WHERE username = ?");
+        $stmt->bind_param("s", $username);
+        $stmt->execute();
+        $result = $stmt->get_result();
+
+        if ($result->num_rows === 1) {
+            $row = $result->fetch_assoc();
+            $hashedPassword = $row['password'];
+
+            if (password_verify($password, $hashedPassword)) {
+                // Credentials correct — start session and go to attendance page
+                $_SESSION['username'] = $username;
+                header("Location: attend.php");
+                exit();
+            } else {
+                $error = "Incorrect username or password.";
+            }
+        } else {
+            $error = "Incorrect username or password.";
+        }
+        $stmt->close();
+    }
+}
+$conn->close();
+?>
+
+

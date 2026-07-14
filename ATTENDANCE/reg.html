@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budaka District Attendance Management System</title>
+    <link rel="shortcut icon" href="image/flag.png" type="image/x-icon">
+
+    <style>
+        * {
+    
+     background-color: white;
+}
+*{
+    margin: 0.1rem;
+    padding: 0em;
+}
+.clear:hover{
+    foil:erase(x,y);
+}
+h2,h1{
+    text-align: center;
+}
+.attend{
+    max-height: 100vh;
+    margin:0% 25rem;
+    border: solid black 0px;
+    padding:  0%;
+    text-align: center;
+    margin: 1rem 30rem 0rem 30rem;
+}
+.image{
+    display: flex;
+    max-width: 100%;
+    margin: 0px;
+    padding: 0;
+    justify-content: space-around;
+    background-color:rgb(253, 62, 62);
+    padding-bottom: 2rem;
+
+}
+.firstimage{
+    width: 30px;
+    height: 20px;
+    padding-left: 0px;
+}
+    .firstimage{
+        border: solid red 2px ;
+        border-radius: 50%;
+    
+    }
+    button{
+        background-color: rgb(77, 19, 19);
+        color: white;
+    }
+    button:hover{
+    color: black;
+    background-color:yellow;
+    text-overflow: ellipsis;
+    surface:wave(x,y);
+}
+a{
+    text-decoration: none;
+    color:blue;
+    
+}
+a:hover{
+    color:yellow;
+    color: rgb(255, 65, 0);
+}
+img:hover{
+    filter: sepia(80%) hue-rotate(180deg);
+    
+}
+img{
+    transition: 0.5s;
+}
+footer{
+    background-color: yellow;
+    text-align:center ;
+    padding: 0.2rem 0rem;
+    margin: 0.3rem 30rem;
+}
+.submit{
+    text-align: center;
+}
+form{
+    background-color: yellow;
+}
+/* Mobile phones */
+@media (max-width: 480px) {
+
+    header h1 {
+        font-size: 18px;
+    }
+
+    header h2 {
+        font-size: 14px;
+    }
+
+    button {
+        width: 50%;
+        margin-top: 3px;
+    }
+
+    
+}
+
+  
+    </style>
+</head>
+<body>
+    <div class="image" id="image">
+      <div class="fisrtimage"> <img src="image/flag.png" alt="gggg" width="70px" height="70px">
+      </div>
+      <div> <h1>BUDAKA DISTRICT ATTENDANCE </h1>
+    <h2> MANAGEMENT SYSTEM</h2></div>
+      <div class="secondimage"> <img src="image/flag.png" alt="secondimage" width="70px" height="70px"></div>
+    </div>
+    
+    <div>
+        <div></div> 
+        <div class="attend">
+            <form id="form1" autocomplete="off" action="logins.php" method="post" style="text-align: justify;" >
+               <fieldset>
+                <legend>
+                    <h2>REGISTER PORTAL</h2>
+                </legend>
+                 <label for="fisrtname"> FIRST NAME<span style="color: red;">*</span>: </label> <br>  
+                <input type="text" name="" id="" placeholder="firstname" required minlength="3"><BR></BR>
+                  <label for="lastname"> LAST NAME<span style="color: red;">*</span>: </label> <br>  
+
+                <input type="text" name="" id="" placeholder="lastname" required><BR></BR>
+
+                  <label for="tel">TEL NO. <span style="color: red;">*</span>: </label> <br>  
+                <input type="tel" name="email" id="telnumber" placeholder="please enter your phone number" required length="10"><BR></BR>
+                  <label for="personalnumber">PERSONAL NUMBER<span style="color: red;">*</span>: </label> <br>  
+                <input type="text" name="personalnumber" id="personalnumber" placeholder="enter your personal number" required minlength="6"><BR></BR>
+                <label for="department">DEPARTMENT<span style="color: red;">*</span>: </label>
+                <select name="department" id="department">
+                    <option value="ADMINISTRATION" class="" selected>ADMINISTRATION</option>
+                    <option value="finance">FINANCE</option>
+                    <option value="statutory">STATUTORY</option>
+                    <option value="works">WORKS</option>
+                    <option value="EDUCATION" class="">EDUCATION</option>
+                    <option value="production">PRODUCTION</option>
+                    <option value="HEALTH" class="" selected>HEALTH</option>
+                    <option value="naturalresources">NATURAL RESOURCES</option>
+                    <option value="communitybasedservices">CBS</option>
+                    <option value="planning">PLANNING</option>
+                    <option value="commerce">COMMERCE</option>
+                    <option value="internalaudit">INTERNAL AUDIT</option>
+                </select> <br> <br>
+                <label for="ROLE">ROLE <small style="color: red;">*</small>: </label>
+                <select name="role" id="role" required>
+                    <option value="admin">ADMIN</option>
+                    <option value="employee">EMPLOYEE</option>
+                    <option value="hr">HR</option>
+                </select> <br> <br>
+                <label for="password">PASSWORD<span style="color: red;">*</span></label> <br>
+               
+                <input type="password" name="password" id="password" placeholder="**********" class="password"> 
+                <button type="button" onclick="togglepassword()"> show </button><BR>
+                    <small id="passworderror" style="color: red;"></small> <br>
+               
+                <label for="password"> CONFIRM PASSWORD<span style="color: red;">*</span></label> <br>
+               
+                <input type="password" name="confirmpassword" id="confirmpassword" class="password" placeholder="**********" > 
+                <button type="button" onclick="togglepasswords()" id="buttons"> show </button><BR>
+                    <small id="passworderror" style="color: red;"></small> <br>
+                <button type="submit" id="">SUBMIT</button>
+                <button type="reset">CLEAR</button>
+               </fieldset>
+
+            </form>
+     <span>I have already registered  </span><a href="login.html" target="_blank" rel="noopener noreferrer">LOGIN</a>
+
+        </div>
+    </div>
+    <footer>
+        
+            <small> @ COPYRIGHT 2026, BUDAKA DISTRICT reserved</small>
+    </footer>
+      <script>
+        //showing and hiding passwords,
+              function togglepassword(){
+    const password = document.getElementById("password");
+    const button = document.querySelector("button");
+    if (password.type ==="password"){
+        password.type ="text";
+        button.textContent = "Hide";
+    
+    }else {
+        password.type = "password";
+        button.textContent = "show";
+    }
+}
+          function togglepasswords(){
+    const confirmpassword = document.getElementById("confirmpassword");
+    const buttons = document.getElementById("buttons");
+    if (confirmpassword.type ==="password"){
+        confirmpassword.type ="text";
+        buttons.textContent = "Hide";
+    
+    }else {
+        confirmpassword.type = "password";
+        buttons.textContent = "show";
+    }
+}
+// verifying if the password is similar to confirmpassword.
+
+//validation of form.
+const form = document.getElementById("form1");
+form.addEventListener("submit", function (event){
+    event.preventDefault();
+    const password = document.getElementById("password").value.trim();
+    const error = document.getElementById("passworderror");
+    const telnumber =document.getElementById("telnumber");
+    // clear the previous error
+    error.textContent ="";
+
+if (password.trim() ===""){
+    error.textContent = "password is required.";
+    return;
+    
+}
+else if (password.length < 8) {
+    alert("must be ");
+
+}
+else if(!/[A-Z]/.test(password)){
+    error.textContent = "password must contain atleast one upper case letter.";
+    return;
+    
+
+}else if(!/[a-z]/.test(password)){
+    error.textContent = "password must contain atleast one lower case letter.";
+    return;
+}else if(!/[0-9]/.test(password)){
+    error.textContent = "password must contain atleast one number.";
+    return;
+
+}else if(!/[!@#%&^$*(),.?{}|<>]/.test(password)){
+    error.textContent = "password must contain atleast one special characters.";
+    return;
+}else{
+   // error.textContent = "succeccfully entered";
+    return;
+}
+
+
+
+});
+
+        </script>
+    
+</body>
+</html>
